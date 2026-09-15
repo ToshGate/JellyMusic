@@ -3,6 +3,10 @@
 An Android music client for [Jellyfin](https://jellyfin.org/), built with
 Kotlin and Jetpack Compose.
 
+> **Note:** Most of this project's code was written with AI assistance
+> (Claude), directed, reviewed, and tested by the maintainer. If that
+> matters to you as a user or contributor, now you know.
+
 ## Features
 
 - Browse and play your Jellyfin music library: albums, artists, playlists,
