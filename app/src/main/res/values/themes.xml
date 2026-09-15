@@ -1,0 +1,25 @@
+<resources>
+    <!-- Theme.AppCompat.NoActionBar rather than the platform's
+         android:Theme.Material.NoActionBar: the Cast device-picker dialog
+         (MediaRouteChooserDialog) is an AppCompatDialog internally, and
+         strictly requires an AppCompat-descended theme to construct at
+         all - it doesn't just read color attributes, it actively checks
+         the theme's inheritance chain and crashes
+         ("IllegalStateException: You need to use a Theme.AppCompat theme
+         (or descendant) with this activity") if it isn't one. Safe to
+         change here specifically because MainActivity is a
+         FragmentActivity, not an AppCompatActivity - only
+         AppCompatActivity enforces this same check on itself, so nothing
+         about how the app's own Activity behaves is affected. Compose's
+         own theming (MaterialTheme, used for everything actually
+         rendered) is entirely separate from this classic XML theme and
+         doesn't read any of it. -->
+    <style name="Theme.JellyfinMusic" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="colorPrimary">@android:color/white</item>
+        <item name="colorPrimaryDark">@android:color/black</item>
+        <item name="colorAccent">@android:color/white</item>
+    </style>
+</resources>
