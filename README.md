@@ -15,6 +15,28 @@ Kotlin and Jetpack Compose.
 > (Claude), directed, reviewed, and tested by the maintainer. If that
 > matters to you as a user or contributor, now you know.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.png" width="160" alt="Home"><br>Home</td>
+    <td align="center"><img src="docs/screenshots/library-albums.png" width="160" alt="Library"><br>Library</td>
+    <td align="center"><img src="docs/screenshots/album.png" width="160" alt="Album"><br>Album</td>
+    <td align="center"><img src="docs/screenshots/player.png" width="160" alt="Player"><br>Player</td>
+    <td align="center"><img src="docs/screenshots/lyrics.png" width="160" alt="Synced lyrics"><br>Synced lyrics</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/queue.png" width="160" alt="Queue"><br>Queue</td>
+    <td align="center"><img src="docs/screenshots/podcast.png" width="160" alt="Podcast"><br>Podcast</td>
+    <td align="center"><img src="docs/screenshots/offline-albums.png" width="160" alt="Offline mode"><br>Offline mode</td>
+    <td align="center"><img src="docs/screenshots/search.png" width="160" alt="Search"><br>Search</td>
+    <td align="center"><img src="docs/screenshots/home-light.png" width="160" alt="Light theme"><br>Light theme</td>
+  </tr>
+</table>
+
+The interface is shown in Portuguese, the default language. Every artist, album,
+podcast, cover and lyric in these pictures is made up.
+
 ## Features
 
 - Browse and play your Jellyfin music library: albums, artists, playlists,
