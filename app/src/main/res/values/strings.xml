@@ -1,5 +1,13 @@
 <resources>
-    <string name="app_name">Jellyfin Music</string>
+    <string name="app_name">JellyMusic</string>
+    <string name="shortcut_continue_short">Continuar a ouvir</string>
+    <string name="shortcut_continue_long">Continuar a ouvir onde ficou</string>
+    <string name="shortcut_favorites_short">Favoritos</string>
+    <string name="shortcut_favorites_long">Abrir os favoritos</string>
+    <string name="shortcut_podcasts_short">Podcasts</string>
+    <string name="shortcut_podcasts_long">Abrir os podcasts</string>
+    <string name="shortcut_search_short">Pesquisar</string>
+    <string name="shortcut_search_long">Pesquisar na biblioteca</string>
 
     <!-- Bottom navigation -->
     <string name="nav_home">Início</string>
@@ -18,6 +26,8 @@
     <string name="library_load_error">Não foi possível carregar a biblioteca:\n%1$s</string>
     <string name="library_favorites_count">%1$d favoritos</string>
     <string name="library_albums_count">%1$d álbuns</string>
+    <string name="library_artists_count">%1$d artistas</string>
+    <string name="library_playlists_count">%1$d listas</string>
 
     <!-- Common actions / dialog buttons -->
     <string name="action_cancel">Cancelar</string>
@@ -33,6 +43,9 @@
     <!-- Home screen -->
     <string name="home_welcome">Bem-vindo</string>
     <string name="home_welcome_named">Bem-vindo %1$s</string>
+    <string name="home_greeting_morning">Bom dia</string>
+    <string name="home_greeting_afternoon">Boa tarde</string>
+    <string name="home_greeting_evening">Boa noite</string>
     <string name="home_recent_albums">Álbuns recentes</string>
     <string name="home_artists">Artistas</string>
     <string name="home_continue_listening">Continua a ouvir</string>
@@ -44,7 +57,9 @@
 
     <!-- Search screen -->
     <string name="search_title">Procurar</string>
+    <string name="search_explore_genres">Explorar géneros</string>
     <string name="search_placeholder">Artistas, álbuns ou músicas</string>
+    <string name="search_clear">Limpar pesquisa</string>
     <string name="search_no_results">Beep Boop, não consegui encontrar o que procuras.</string>
     <string name="search_back_to_genres">Voltar aos géneros</string>
     <string name="search_no_albums_in_genre">Sem álbuns neste género.</string>
@@ -67,7 +82,7 @@
     <string name="track_menu_download_remove">Remover transferência</string>
 
     <!-- Settings screen -->
-    <string name="settings_section_servers">Servidores</string>
+    <string name="settings_section_servers">Servidor</string>
     <string name="settings_section_playback">Reprodução</string>
     <string name="settings_quality_label">Qualidade</string>
     <string name="settings_section_downloads">Transferências</string>
@@ -80,7 +95,7 @@
     <string name="settings_downloads_count">%1$d música(s) transferida(s)</string>
     <string name="settings_theme">Tema</string>
     <string name="settings_accent_color">Cor de destaque</string>
-    <string name="settings_sign_out_all">Terminar sessão em todos os servidores</string>
+    <string name="settings_sign_out_all">Terminar sessão</string>
     <string name="settings_version">Versão %1$s</string>
     <string name="settings_language_system">Automático (idioma do dispositivo)</string>
     <string name="settings_language_pt">Português</string>
@@ -94,4 +109,12 @@
     <string name="download_status_queued">Em fila</string>
     <string name="download_status_completed">Transferido</string>
     <string name="download_status_failed">Falhou</string>
+    <string name="server_unreachable">Servidor inacessível</string>
+    <string name="library_scan_started">Atualização pedida ao servidor</string>
+    <string name="library_scan_denied">Só um administrador do Jellyfin pode atualizar a biblioteca</string>
+    <string name="library_scan_failed">Não foi possível pedir a atualização</string>
+    <string name="library_tab_podcasts">Podcasts</string>
+    <string name="library_podcasts_count">%1$d podcasts</string>
+    <string name="podcast_episodes_count">%1$d episódios</string>
+    <string name="search_section_podcasts">Podcasts</string>
 </resources>

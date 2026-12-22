@@ -43,3 +43,6 @@ Thumbs.db
 
 # Local test/debug artifacts
 *.hprof
+*.p12
+key store
+key_store

@@ -1,4 +1,4 @@
-# JellyfinMusic
+# JellyMusic
 
 An Android music client for [Jellyfin](https://jellyfin.org/), built with
 Kotlin and Jetpack Compose.
@@ -16,13 +16,22 @@ Kotlin and Jetpack Compose.
 - Synced lyrics via [LRCLIB](https://lrclib.net/).
 - Offline downloads, including artwork, that survive the app being
   killed.
-- Google Cast (Chromecast) support: casts the full queue (including
-  shuffle and repeat) to a connected device, not just the current track.
+- Redesigned interface: floating mini player, full-screen player with
+  queue and synced lyrics, rounded cards, Plus Jakarta Sans.
+- Download whole albums or artists, see what is already downloaded, and
+  remove it in one go; dedicated offline mode.
+- Google Cast (Chromecast) support.
+- Podcasts: episodes (audio and video) with playback speed, resume
+  position and a video view.
+- Android Auto browsing and search, plus launcher shortcuts (continue
+  listening, favorites, podcasts, search).
+- Optional diagnostic log that stays on the phone until you share it, with
+  tokens and passwords masked.
 - Session resume: reopening the app after the background playback
   service was killed picks up right where you left off.
 - Playlist management (create, edit, delete).
 - Light/dark theme with a customizable accent color.
-- Multiple saved servers, with encrypted local token storage.
+- Encrypted local token storage.
 - Partial internationalization (Portuguese default, English available).
 
 ## Tech stack
@@ -34,15 +43,25 @@ Kotlin and Jetpack Compose.
 - Google Cast SDK for Chromecast support
 - Android `DownloadManager` for offline downloads
 
+## Requirements and download
+
+Android 14 (API 34) or newer. The signed APK is attached to each
+[release](https://github.com/ToshGate/JellyMusic/releases) as
+`JellyMusic-<version>.apk`. Current version: **1.32.51**.
+
 ## Building
 
-Requires Android Studio (or the command line with Android SDK + JDK 21)
+Requires Android Studio (or the command line with Android SDK + JDK 17+)
 and a `local.properties` file pointing at your Android SDK — see
 [BUILD.md](BUILD.md) for details.
 
 ```
 ./gradlew assembleDebug
 ```
+
+The app bundles the Plus Jakarta Sans font (SIL Open Font License 1.1,
+see `licenses/PlusJakartaSans-OFL.txt`) and the player control icons from
+Tabler Icons (MIT, see `licenses/Tabler-Icons-MIT.txt`).
 
 ## License
 

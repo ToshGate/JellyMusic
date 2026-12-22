@@ -1,10 +1,10 @@
 # Keep kotlinx.serialization models
 -keepattributes *Annotation*, InnerClasses
--keep,includedescriptorclasses class com.jellyfinmusic.player.network.model.**$$serializer { *; }
--keepclassmembers class com.jellyfinmusic.player.network.model.** {
+-keep,includedescriptorclasses class com.jellymusic.player.network.model.**$$serializer { *; }
+-keepclassmembers class com.jellymusic.player.network.model.** {
     *** Companion;
 }
--keepclasseswithmembers class com.jellyfinmusic.player.network.model.** {
+-keepclasseswithmembers class com.jellymusic.player.network.model.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 
@@ -12,4 +12,4 @@
 # only as a string in AndroidManifest.xml's OPTIONS_PROVIDER_CLASS_NAME
 # meta-data - nothing in Kotlin code calls it directly, so without this
 # rule R8 could strip or rename it as apparently unused in a release build.
--keep class com.jellyfinmusic.player.cast.CastOptionsProvider { *; }
+-keep class com.jellymusic.player.cast.CastOptionsProvider { *; }

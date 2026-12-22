@@ -14,7 +14,7 @@
          own theming (MaterialTheme, used for everything actually
          rendered) is entirely separate from this classic XML theme and
          doesn't read any of it. -->
-    <style name="Theme.JellyfinMusic" parent="Theme.AppCompat.NoActionBar">
+    <style name="Theme.JellyMusic" parent="Theme.AppCompat.NoActionBar">
         <item name="android:windowBackground">@android:color/black</item>
         <item name="android:statusBarColor">@android:color/black</item>
         <item name="android:navigationBarColor">@android:color/black</item>

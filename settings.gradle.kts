@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "JellyfinMusic"
+rootProject.name = "JellyMusic"
 include(":app")

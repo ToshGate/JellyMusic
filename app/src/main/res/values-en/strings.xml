@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Jellyfin Music</string>
+    <string name="app_name">JellyMusic</string>
 
     <!-- Bottom navigation -->
     <string name="nav_home">Home</string>
@@ -18,6 +18,8 @@
     <string name="library_load_error">Couldn\'t load your library:\n%1$s</string>
     <string name="library_favorites_count">%1$d favorites</string>
     <string name="library_albums_count">%1$d albums</string>
+    <string name="library_artists_count">%1$d artists</string>
+    <string name="library_playlists_count">%1$d playlists</string>
 
     <!-- Common actions / dialog buttons -->
     <string name="action_cancel">Cancel</string>
@@ -33,6 +35,9 @@
     <!-- Home screen -->
     <string name="home_welcome">Welcome</string>
     <string name="home_welcome_named">Welcome %1$s</string>
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
     <string name="home_recent_albums">Recent albums</string>
     <string name="home_artists">Artists</string>
     <string name="home_continue_listening">Continue listening</string>
@@ -44,7 +49,9 @@
 
     <!-- Search screen -->
     <string name="search_title">Search</string>
+    <string name="search_explore_genres">Explore genres</string>
     <string name="search_placeholder">Artists, albums or songs</string>
+    <string name="search_clear">Clear search</string>
     <string name="search_no_results">Beep Boop, couldn\'t find what you\'re looking for.</string>
     <string name="search_back_to_genres">Back to genres</string>
     <string name="search_no_albums_in_genre">No albums in this genre.</string>
@@ -67,7 +74,7 @@
     <string name="track_menu_download_remove">Remove download</string>
 
     <!-- Settings screen -->
-    <string name="settings_section_servers">Servers</string>
+    <string name="settings_section_servers">Server</string>
     <string name="settings_section_playback">Playback</string>
     <string name="settings_quality_label">Quality</string>
     <string name="settings_section_downloads">Downloads</string>
@@ -80,7 +87,7 @@
     <string name="settings_downloads_count">%1$d song(s) downloaded</string>
     <string name="settings_theme">Theme</string>
     <string name="settings_accent_color">Accent color</string>
-    <string name="settings_sign_out_all">Sign out of all servers</string>
+    <string name="settings_sign_out_all">Sign out</string>
     <string name="settings_version">Version %1$s</string>
     <string name="settings_language_system">Automatic (device language)</string>
     <string name="settings_language_pt">Português</string>
@@ -94,4 +101,12 @@
     <string name="download_status_queued">Queued</string>
     <string name="download_status_completed">Downloaded</string>
     <string name="download_status_failed">Failed</string>
+    <string name="server_unreachable">Server unreachable</string>
+    <string name="library_scan_started">Update requested from the server</string>
+    <string name="library_scan_denied">Only a Jellyfin administrator can update the library</string>
+    <string name="library_scan_failed">Could not request the update</string>
+    <string name="library_tab_podcasts">Podcasts</string>
+    <string name="library_podcasts_count">%1$d podcasts</string>
+    <string name="podcast_episodes_count">%1$d episodes</string>
+    <string name="search_section_podcasts">Podcasts</string>
 </resources>

@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -5,24 +7,42 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization")
 }
 
+// Release signing: reads keystore.properties (git-ignored) from the project
+// root when it exists; without it the release build is simply unsigned.
+val keystoreProps = Properties()
+rootProject.file("keystore.properties").takeIf { it.exists() }
+    ?.inputStream()?.use { keystoreProps.load(it) }
+
 android {
-    namespace = "com.jellyfinmusic.player"
+    namespace = "com.jellymusic.player"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.jellyfinmusic.player"
+        applicationId = "com.jellymusic.player"
         // Android 14 (tablets) as the minimum supported version
         minSdk = 34
         // Android 16 as the target platform
         targetSdk = 36
-        versionCode = 176
-        versionName = "1.21.3"
+        versionCode = 299
+        versionName = "1.32.51"
 
         vectorDrawables.useSupportLibrary = true
     }
 
+    signingConfigs {
+        if (keystoreProps.containsKey("storeFile")) {
+            create("release") {
+                storeFile = rootProject.file(keystoreProps.getProperty("storeFile"))
+                storePassword = keystoreProps.getProperty("storePassword")
+                keyAlias = keystoreProps.getProperty("keyAlias")
+                keyPassword = keystoreProps.getProperty("keyPassword")
+            }
+        }
+    }
+
     buildTypes {
         release {
+            signingConfigs.findByName("release")?.let { signingConfig = it }
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
@@ -79,6 +99,10 @@ dependencies {
 
     // Media playback (Google's recommended modern player stack)
     implementation("androidx.media3:media3-exoplayer:1.5.1")
+    // HLS: needed to play what the server transcodes (a quality limit below a
+    // track's bitrate, or a format the phone cannot decode). Without this module
+    // ExoPlayer cannot play .m3u8 at all - Jellify and the Jellyfin app have it.
+    implementation("androidx.media3:media3-exoplayer-hls:1.5.1")
     implementation("androidx.media3:media3-session:1.5.1")
     implementation("androidx.media3:media3-common:1.5.1")
     // Lets ExoPlayer stream over the same connection-pooled, HTTP/2-capable
@@ -113,6 +137,7 @@ dependencies {
 
     // Image loading
     implementation("io.coil-kt:coil-compose:2.7.0")
+
 
     // Async
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
