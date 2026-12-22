@@ -1,7 +1,7 @@
 # JellyMusic 1.32.51
 
 Big update since 1.22: new look, podcasts, Android Auto and a diagnostic log.
-Requires Android 14 or newer. Download `JellyMusic-1.32.51.apk` below.
+Requires Android 14 or newer. Download `JellyMusic.v1.32.51.apk` below.
 
 ## What's new since 1.22
 

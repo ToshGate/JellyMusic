@@ -55,7 +55,7 @@ Kotlin and Jetpack Compose.
 
 Android 14 (API 34) or newer. The signed APK is attached to each
 [release](https://github.com/ToshGate/JellyMusic/releases) as
-`JellyMusic-<version>.apk`. Current version: **1.32.51**.
+`JellyMusic.v<version>.apk`. Current version: **1.32.51**.
 
 Versions up to 1.22.1 used a different package name and signing key, so newer
 versions install as a separate app: sign in again and uninstall the old one.
