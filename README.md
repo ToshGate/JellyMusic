@@ -1,5 +1,13 @@
 # JellyMusic
 
+<p align="center">
+  <a href="#requirements-and-download"><img alt="Android 14+" src="https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white"></a>
+  <a href="https://github.com/ToshGate/JellyMusic/releases"><img alt="Version 1.32.51" src="https://img.shields.io/badge/version-1.32.51-blue"></a>
+  <img alt="Kotlin 2.1" src="https://img.shields.io/badge/Kotlin-2.1-7F52FF?logo=kotlin&logoColor=white">
+  <a href="LICENSE"><img alt="License GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-green"></a>
+  <img alt="Developed with AI" src="https://img.shields.io/badge/developed%20with-AI-orange">
+</p>
+
 An Android music client for [Jellyfin](https://jellyfin.org/), built with
 Kotlin and Jetpack Compose.
 
