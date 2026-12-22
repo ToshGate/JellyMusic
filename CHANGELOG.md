@@ -8,7 +8,7 @@ All notable changes to this project are documented here. Dates use YYYY-MM-DD.
 - Android Auto: `onGetItem` answered "bad value" (-3) for every folder the car listed (Álbuns, Artistas, Listas,
   Favoritos, Recentes, and each album / artist / playlist). Those items are now answered, so the car can read
   their titles without an error.
-- Android Auto search: a double space from the car's keyboard ("wan  show") gave 0 results; whitespace in the
+- Android Auto search: a double space from the car's keyboard ("nome  artista") gave 0 results; whitespace in the
   query is now collapsed.
 
 ## 1.32.50 — 2026-12-12
@@ -1025,7 +1025,7 @@ what it receives.
   applied in the app with one shared rule (`AlphabeticalOrder`: '#' for
   digits/symbols/non-Latin, then A-Z ignoring case and accents) so the order and
   the filter can't disagree - the server's own sort name can drop a leading
-  "The", which would put "The Beatles" among the B's under T. The Home shelf of
+  "The", which would put "The Artista" among the B's under T. The Home shelf of
   recent albums is unchanged.
 - **Albums inside an artist are now A-Z** (were newest first). Side effect: the
   artist's "play" button now queues the albums in that same A-Z order.

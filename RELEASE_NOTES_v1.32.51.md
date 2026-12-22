@@ -33,9 +33,11 @@ Full list: [CHANGELOG.md](https://github.com/ToshGate/JellyMusic/blob/main/CHANG
 
 ## Installing
 
-The APK is signed with the project key (certificate `CN=ToshGate`). If you have
-a build signed with a different key installed, uninstall it first (this
-removes the app's data).
+**Coming from v1.22.1 or earlier:** this is installed as a separate app, not as
+an update. The package name changed (`com.jellyfinmusic.player` →
+`com.jellymusic.player`) and so did the signing key. Install the new version,
+sign in again and download your offline music again, then uninstall the old
+app. Uninstalling it removes its settings and downloads.
 
 > Most of this project's code was written with AI assistance (Claude),
 > directed, reviewed and tested by the maintainer.
